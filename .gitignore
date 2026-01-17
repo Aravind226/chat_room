@@ -1,0 +1,41 @@
+# --- Python & Django ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.swp
+*.swo
+
+# Virtual Environments
+env/
+venv/
+.venv/
+
+# Django local settings & database
+*.sqlite3
+db.sqlite3-journal
+local_settings.py
+
+# Environment variables (Crucial for security)
+.env
+.env.local
+
+# Django Media (User uploads)
+media/
+staticfiles/
+
+# --- React & Node ---
+node_modules/
+build/
+dist/
+.npm
+.eslintcache
+
+# --- OS & Editors ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+
+# --- Docker (Optional if you dont want local volumes tracked) ---
+.docker/
